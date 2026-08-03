@@ -1,7 +1,6 @@
-# linorobot2_hardware
+<img width="400" alt="linorobot2 pic" src="https://github.com/user-attachments/assets/982f6872-f4ff-4f90-b6ec-e96aa8fcfa94" />
 
-<img width="450" alt="linorobot2 pic" src="https://github.com/user-attachments/assets/982f6872-f4ff-4f90-b6ec-e96aa8fcfa94" />
-
+## linorobot2_hardware
 The repository to configure and flash firmware for the yahboom microros expansion board which runs ESP32-S3
 Its kinda all over the place due to the incompatibility between the projects hardware and the hardware supported by the original linorobot2_hardware
 The incompatibility includes: 
